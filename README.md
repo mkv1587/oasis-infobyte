@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Web Development Beginner Projects
 
 Three beginner-friendly web development projects, each self-contained in its own folder.
@@ -34,3 +35,6 @@ temperature converter/
   style.css
 README.md   (this file)
 ```
+=======
+# oasis-infobyte
+>>>>>>> 14743fb337f7cf2574d0887a043783f5fde9788c
